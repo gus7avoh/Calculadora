@@ -35,6 +35,7 @@ No Windows, execute `calculadora.exe`.
 - As operações são feitas **da esquerda para a direita**, sem precedência: `1+2*3` resulta em `9`
 - A expressão deve ser digitada sem espaços
 - Não há suporte a parênteses nem a números negativos na expressão
+- Compilada com versões recentes do g++, a opção de expressões é encerrada com erro, porque a função `visor` não tem `return`. Seno e cosseno funcionam normalmente
 
 ## Autor
 
